@@ -1,0 +1,31 @@
+body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .navbar {
+    background: transparent;
+  }
+  
+  .hero {
+    height: 100vh;
+    background: linear-gradient(120deg, #667eea, #764ba2);
+  }
+  
+  .app-img {
+    max-height: 450px;
+  }
+  
+  .feature-card {
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .cta {
+    background: linear-gradient(120deg, #764ba2, #667eea);
+    padding: 80px 0;
+  }
+  
